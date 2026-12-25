@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="12" fill="#eef2fb"/>
+  <rect x="70" y="60" width="60" height="105" rx="8" fill="#2f6fd0"/><rect x="84" y="38" width="32" height="24" fill="#e24b7a"/><rect x="78" y="95" width="44" height="40" fill="#fff"/><text x="100" y="120" font-family="Arial" font-size="11" font-weight="bold" text-anchor="middle" fill="#2f6fd0">Baby</text>
+  <text x="100" y="185" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#134">Panadol Syrup</text>
+</svg>

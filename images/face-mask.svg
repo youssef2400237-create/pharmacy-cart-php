@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="200" height="200" viewBox="0 0 200 200">
+  <rect width="200" height="200" rx="12" fill="#eef3f8"/>
+  <path d="M30 80 Q100 40 170 80 Q170 140 100 150 Q30 140 30 80Z" fill="#fff" stroke="#9ab" stroke-width="4"/><circle cx="100" cy="105" r="22" fill="#dde6ee" stroke="#9ab" stroke-width="3"/>
+  <text x="100" y="185" font-family="Arial" font-size="16" font-weight="bold" text-anchor="middle" fill="#456">Face Mask</text>
+</svg>

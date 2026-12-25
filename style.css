@@ -1,0 +1,77 @@
+* { box-sizing: border-box; }
+
+body {
+    margin: 0;
+    font-family: Calibri, "Segoe UI", Arial, sans-serif;
+    background: #fff;
+    color: #222;
+}
+
+.page { max-width: 980px; margin: 30px auto; padding: 0 15px; }
+
+/* ---------- Products ---------- */
+.products {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 10px;
+    justify-content: center;
+}
+
+.card {
+    width: 175px;
+    border: 1px solid #e3e3e3;
+    border-radius: 4px;
+    padding: 12px 8px;
+    text-align: center;
+    font-size: 13px;
+    background: #fff;
+}
+.card-title { font-weight: bold; font-size: 13px; min-height: 34px; }
+.card img { width: 100px; height: 100px; object-fit: contain; margin: 8px 0; }
+.price { color: #1f5fa8; font-weight: bold; margin: 10px 0 8px; }
+.options { min-height: 60px; line-height: 1.9; }
+
+.add-form { margin-top: 6px; display: flex; justify-content: center; gap: 6px; }
+.qty { width: 38px; padding: 2px 4px; border: 1px solid #bbb; font-size: 12px; }
+
+.btn {
+    border: none;
+    color: #fff;
+    cursor: pointer;
+    padding: 4px 10px;
+    font-size: 12px;
+    border-radius: 2px;
+}
+.btn-orange { background: #ec9a4b; }
+.btn-orange:hover { background: #d9873a; }
+
+/* ---------- Cart ---------- */
+.cart { margin: 40px auto 0; max-width: 520px; border: 1px solid #eee; }
+
+.cart-header {
+    background: #6aaef2;
+    color: #fff;
+    padding: 10px 14px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.btn-empty {
+    background: #fff;
+    color: #e11;
+    border: none;
+    border-radius: 3px;
+    padding: 4px 12px;
+    cursor: pointer;
+    font-size: 13px;
+}
+.btn-empty:hover { background: #ffecec; }
+
+.cart table { width: 100%; border-collapse: collapse; text-align: center; }
+.cart th { background: #f0f0f0; padding: 14px 8px; }
+.cart td { padding: 18px 8px; border-bottom: 1px solid #eee; }
+.cart td.name { font-weight: bold; }
+.cart td form { margin: 0; }
+
+.cart-empty { padding: 25px; text-align: center; color: #777; }
+.total { text-align: center; padding: 12px; }
